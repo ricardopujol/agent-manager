@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# Secrets / local overrides
+.env
+*.local
+.claude/settings.local.json
+
+# Routing eval results (one file per run)
+tests/routing/results/
+
+# Test-only dependencies
+node_modules/
+
+# Your own project map for /tools (start from project-folders.example.json)
+skills/tools/project-folders.json

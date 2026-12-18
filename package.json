@@ -1,0 +1,11 @@
+{
+  "name": "agent-creator-tests",
+  "private": true,
+  "description": "Test-only dependencies for the hook scripts under skills/. The hooks themselves use only the Node standard library.",
+  "scripts": {
+    "test": "node --test --test-concurrency=2 skills/worktree/scripts/*.test.js skills/tools/scripts/*.test.js skills/council/scripts/*.test.js tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "fast-check": "4.10.2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "agent-creator": ["agent-creator"],
+  "web-app": ["my-web-app", "my-web-app-landing"],
+  "audio": ["my-audio-tools", "C:\\path\\to\\an\\audio\\project"],
+  "side-project": []
+}

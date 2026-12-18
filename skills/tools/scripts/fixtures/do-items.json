@@ -1,0 +1,6 @@
+[
+  {"code": "R1", "title": "Wire the alpha thing", "projects": ["alpha"], "status": "todo", "note": "go"},
+  {"code": "R2", "title": "Finished alpha work", "projects": ["alpha"], "status": "done", "note": ""},
+  {"code": "R3", "title": "Beta only", "projects": ["beta"], "status": "wait", "note": ""},
+  {"code": "R4", "title": "Both", "projects": ["beta", "alpha"], "status": "queue", "note": ""}
+]
